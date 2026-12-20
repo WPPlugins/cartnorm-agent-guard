@@ -1,0 +1,39 @@
+/* Cartnorm Agent Guard — admin. Calm colours: green done, amber check, blue to do. */
+.cartnorm-ag .nav-tab-wrapper { margin-bottom: 16px; }
+.cartnorm-ag-card { background: #fff; border: 1px solid #dcdcde; border-radius: 6px; padding: 4px 20px 16px; margin: 0 0 20px; max-width: 1000px; }
+.cartnorm-ag-card h2 { font-size: 15px; margin: 16px 0 8px; }
+.cartnorm-ag-card.is-new { border-color: #00a32a; border-width: 2px; }
+.cartnorm-ag-checks { max-width: 1000px; margin: 0 0 24px; }
+.cartnorm-ag-checks li { background: #fff; border: 1px solid #dcdcde; border-left-width: 4px; border-radius: 4px; padding: 10px 14px; margin: 0 0 8px; line-height: 1.6; }
+.cartnorm-ag-checks li.is-ok { border-left-color: #00a32a; }
+.cartnorm-ag-checks li.is-warn { border-left-color: #dba617; }
+.cartnorm-ag-checks li.is-todo { border-left-color: #2271b1; }
+.cartnorm-ag-checks li.is-info { border-left-color: #8c8f94; }
+.cartnorm-ag-checks li a { margin-left: 6px; }
+.cartnorm-ag-badge { display: inline-block; min-width: 52px; font-size: 11px; text-transform: uppercase; letter-spacing: .03em; color: #50575e; margin-right: 8px; }
+.is-ok .cartnorm-ag-badge { color: #007017; }
+.is-warn .cartnorm-ag-badge { color: #8a6100; }
+.cartnorm-ag-stats { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; max-width: 1000px; margin-bottom: 20px; }
+.cartnorm-ag-stats div { background: #fff; border: 1px solid #dcdcde; border-radius: 6px; padding: 14px 16px; }
+.cartnorm-ag-stats strong { display: block; font-size: 24px; line-height: 1.2; }
+.cartnorm-ag-stats span { color: #50575e; }
+.cartnorm-ag-steps { max-width: 1000px; }
+.cartnorm-ag-steps li { margin-bottom: 8px; }
+.cartnorm-ag-lead { font-size: 14px; max-width: 800px; }
+.cartnorm-ag-table td { vertical-align: top; }
+.cartnorm-ag-table .description { margin: 4px 0 0; }
+.cartnorm-ag-tag { display: inline-block; font-size: 11px; padding: 1px 8px; border-radius: 10px; background: #f0f0f1; color: #50575e; white-space: nowrap; }
+.cartnorm-ag-tag.is-read, .cartnorm-ag-tag.is-allowed { background: #e6f4ea; color: #00661a; }
+.cartnorm-ag-tag.is-write, .cartnorm-ag-tag.is-held { background: #eef4fa; color: #1d4f7c; }
+.cartnorm-ag-tag.is-danger, .cartnorm-ag-tag.is-blocked, .cartnorm-ag-tag.is-error { background: #fcf0d6; color: #7a5600; }
+.cartnorm-ag-radio { display: block; margin: 0 0 10px; }
+.cartnorm-ag-inline { display: inline-block; margin: 0 10px 4px 0; }
+.cartnorm-ag-pre { background: #f6f7f7; border: 1px solid #dcdcde; border-radius: 4px; padding: 10px 12px; white-space: pre-wrap; word-break: break-all; max-height: 320px; overflow: auto; font-size: 12px; margin: 6px 0; }
+.cartnorm-ag-codewrap { position: relative; }
+.cartnorm-ag-codewrap .cartnorm-ag-pre { padding-right: 84px; min-height: 30px; }
+.cartnorm-ag-templates > summary { cursor: pointer; font-weight: 600; margin: 8px 0; }
+.cartnorm-ag-codewrap .cartnorm-ag-copy { position: absolute; top: 6px; right: 6px; }
+.cartnorm-ag-client h3 { margin: 18px 0 4px; font-size: 14px; }
+.cartnorm-ag-secret { font-size: 14px; background: #fff8e5; padding: 2px 6px; }
+.cartnorm-ag-warn { color: #8a6100; }
+.cartnorm-ag-danger-link { color: #8a6100 !important; }
